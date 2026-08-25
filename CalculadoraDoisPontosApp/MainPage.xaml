@@ -4,12 +4,55 @@
              x:Class="CalculadoraDoisPontosApp.MainPage">
 
     <ScrollView>
-        <Label Text="Calculadora de Dois Pontos"
-               FontSize="20"
-               HorizontalOptions="Center"
-               Margin="0,20,0,20" />
+        <StackLayout>
+            <Label Text="Calculadora de Dois Pontos"
+                   FontSize="20"
+                   HorizontalOptions="Center"
+                   Margin="0,20,0,20" />
+            
+            <Label Text="Digite o valor de x1:"
+                   FontSize="16"
+                   Margin="10,0,10,0" />
+            
+            <Entry x:Name="x1Entry"
+                   Placeholder="x1"
+                   Margin="10,0,10,0" />
+            
+            <Label Text="Digite o valor de y1:"
+                   FontSize="16"
+                   Margin="10,10,10,0" />
+            
+            <Entry x:Name="y1Entry"
+                   Placeholder="y1"
+                   Margin="10,0,10,0" />
+            
+            <Label Text="Digite o valor de x2:"
+                   FontSize="16"
+                   Margin="10,10,10,0" />
 
+            <Entry x:Name="x2Entry"
+                   Placeholder="x2"
+                   Margin="10,0,10,0" />
 
+            <Label Text="Digite o valor de y2:"
+                   FontSize="16"
+                   Margin="10,10,10,0" />
+
+            <Entry x:Name="y2Entry"
+                   Placeholder="y2"
+                   Margin="10,0,10,0" />
+
+            <Button Text="Calcular Distância"
+                    x:Name="calculateButton"
+                    Clicked="calculateButton_Clicked"
+                    Margin="10,20,10,0" />
+            
+            <Editor x:Name="resultTextView"
+                    FontSize="16"
+                    Margin="10,20,10,0"
+                    IsReadOnly="True" />
+            
+        </StackLayout>
     </ScrollView>
 
 </ContentPage>
